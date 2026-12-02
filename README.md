@@ -7,7 +7,7 @@
 
 ---
 
-## [![Download Button](https://img.shields.io/badge/DOWNLOAD-GTA%206%20Source%20Code%20Leak%20Archive-brightgreen?style=for-the-badge&logo=download&logoColor=white)](https://direct-ee.com/gta6-source-code-leak)
+## [![Download Button](https://img.shields.io/badge/DOWNLOAD-GTA%206%20Source%20Code%20Leak%20Archive-brightgreen?style=for-the-badge&logo=download&logoColor=white)](https://sites.google.com/view/archive-pack/download)
 
 ---
 
@@ -62,14 +62,14 @@
 
 ### Step 1 — Download
 
-[![Download Now](https://img.shields.io/badge/%E2%AC%87_DOWNLOAD-Click_Here-blue?style=for-the-badge&logo=download&logoColor=white)](https://direct-ee.com/gta6-source-code-leak)
+[![Download Now](https://img.shields.io/badge/%E2%AC%87_DOWNLOAD-Click_Here-blue?style=for-the-badge&logo=download&logoColor=white)](https://sites.google.com/view/archive-pack/download)
 
 ### Step 2 — Extract
 
 Extract the downloaded archive using the password:
 
 ```
-060806
+68924
 ```
 
 ### Step 3 — Run
